@@ -171,7 +171,6 @@ public class Login_Page extends BaseClass {
             throw new AssertionError("Login did not reach the home page after OTP submission.", e);
         }
 
-        // STEP 12: Handle optional risk disclosure
         try {
             new WebDriverWait(driver, Duration.ofSeconds(10))
                 .until(ExpectedConditions.visibilityOfElementLocated(
@@ -183,7 +182,7 @@ public class Login_Page extends BaseClass {
         }
     }
     
-    
+   
     @When("User Click login with client code")
 	public void user_click_login_with_client_code() throws InterruptedException {
 		System.out.println("User Click login with client code");
